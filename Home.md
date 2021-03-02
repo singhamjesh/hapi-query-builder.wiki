@@ -118,7 +118,7 @@ Passing modal with comma separated in $populate
 
 ### Sort
 Passing DB field name for shorting in $sort     
-_For Ascending pass value 1 and _         
+_For Ascending pass value 1 or_             
 _For Descending pass value -1_     
 ```   
 * /api-path?$sort=field|1 or    
@@ -135,16 +135,16 @@ Skip record for pagination in $skip(By default it's 0)
 ```
 
 ### Limit
-Passing limit for total number of record for pagination in $limit.
-You defaultLimit must be pass in plugin option    
+Passing limit for total number of record for pagination in $limit.                            
+You defaultLimit must be pass in plugin option                    
 ```
 * /api-path?$limit=value
 * Ex- /user?$limit=100
 ```
 
 ### Version
-You can also pass v1 and v2 for hapi-query-bulder version
-If you not pass v1 or v2 in query params it's by default use version 1   
+You can also pass v1 and v2 for hapi-query-bulder version                               
+If you not pass v1 or v2 in query params it's by default use version 1                             
 ```
 * /api-path?v=value
 * Ex- /user?$v=2
