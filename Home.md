@@ -81,7 +81,39 @@ You can get mongoose query in handler in hapi.js
 ```
 
 ## Documentation
+### Where    
+Passing DB field name and match value without dollar symbol      
+* _/api-path?field1=value&field2=value&.....fieldn=value_
+* _Ex- /user?_id=5ff48a66070a2466418e6adc&email=example@email.com_   
 
+### Select field value
+Passing DB field name with space in $select     
+_/api-path?$select=field1 field2 field3..... fieldn_     
+_Ex- /user?$select=_id email title name_     
+
+### Search with case sensitive
+Passing DB field name and search value with pip operator in $search
+_/api-path?$search=field|value_
+_Ex- /user?$search=name|mohan_
+
+### Search without case sensitive
+Passing DB field name and search value with pip operator in $isearch
+_/api-path?$isearch=field|value_
+_Ex- /user?$isearch=name|Mohan_
+
+### Populate
+Passing modal with comma separated in $populate 
+_/api-path?$populate=modal1,modal2,....modaln_
+_Ex- /user?$populate=post,comment_
+
+### Sort
+Passing DB field name for shorting in $sort 
+For Ascending pass value 1 and 
+For Descending pass value -1
+_/api-path?$sort=field|1_ or
+_/api-path?$sort=field|-1_
+_Ex- /user?$sort=updatedAt|1_ or 
+_Ex- /user?$sort=updatedAt|-1_
 
 
 ## Thanks
